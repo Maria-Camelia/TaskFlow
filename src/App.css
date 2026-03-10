@@ -1,0 +1,13 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  margin-left: 5px;
+}

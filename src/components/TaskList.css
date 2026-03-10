@@ -1,0 +1,221 @@
+
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a0f;
+  color: #e0e0e0;
+}
+
+/* CONTAINER PRINCIPAL */
+.task-container {
+  max-width: 700px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* TOTAL ORE */
+.total-hours {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1c1c1c, #2b2b3b);
+  padding: 14px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.7);
+  text-align: center;
+}
+
+/* CONTAINER FORM + LISTA TASKURI */
+.task-list-container {
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  border-radius: 16px;
+  background: #1f1f2e;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+  padding: 20px;
+  gap: 10px;
+}
+
+/* FORMULAR TASK */
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* INPUT URI */
+.task-form input[type="text"],
+.task-form input[type="number"],
+.task-form input[type="date"],
+.task-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #2b2b3b;
+  color: #fff;
+  font-size: 14px;
+  flex: 1;
+}
+
+.task-form input[type="text"] {
+  flex: 2;
+}
+
+.task-form input[type="number"]::-webkit-inner-spin-button,
+.task-form input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    opacity: 0; /* le face invizibile */
+}
+
+
+
+
+/* BUTTON ADAUGARE */
+.task-form button {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(145deg, #00cfff, #0077b6);
+  color: #fff;
+  transition: all 0.2s;
+}
+.task-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+  background: linear-gradient(145deg, #0077b6, #00cfff);
+}
+
+/* LISTA TASKURI CU SCROLL */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* TASK ITEM - simplu si clar */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #2b2b3b;
+  border-left: 6px solid transparent;
+  cursor: grab;
+  transition: all 0.15s;
+  gap: 10px;
+}
+
+/* TASK ITEM HOVER */
+.task-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* TASK DONE */
+.task-item.done {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+/* TASK TITLE */
+.task-title {
+  flex: 1;
+  margin-right: 10px;
+}
+
+/* BUTOANE TASK - mai aerisite */
+.task-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.task-buttons button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.task-buttons .done-btn { background: #28a745; color: #fff; }
+.task-buttons .edit-btn { background: #ffc107; color: #000; }
+.task-buttons .delete-btn { background: #dc3545; color: #fff; }
+
+.task-buttons button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* FORMULAR EDITARE TASK */
+.edit-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+  background-color: #3c3c4d;
+  padding: 14px;
+  border-radius: 14px;
+}
+
+/* Wrapper pentru export/import */
+.task-export-import {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+/* Butoane export */
+.task-export-import button {
+  background-color: #00cfff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.task-export-import button:hover {
+  background-color: #00a5cc;
+}
+
+/* Label pentru import (input ascuns) */
+.task-export-import label {
+  position: relative;
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #6a6afc;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.task-export-import label:hover {
+  background-color: #5757d0;
+}
+
+/* Ascund input-ul real */
+.task-export-import label input[type="file"] {
+  display: none;
+}
+

@@ -1,0 +1,96 @@
+/* Containerul pentru toate calendarele */
+.calendars-container {
+  display: grid;
+  grid-template-columns: repeat(2, 600px); /* 2 coloane fixe de 550px */
+  gap: 40px 50px; /* 40px vertical, 50px între coloane */
+  margin-top: 30px;
+  justify-content: center; /* le centrează */
+}
+
+/* Wrapper individual pentru fiecare calendar */
+.calendar-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Calendarul propriu-zis */
+.calendar-container {
+  background: #1f1f2e;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+  width: 100%;
+  min-width: 550px; /* mai lat */
+}
+
+/* Header-ul calendarului cu lună și butoane */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.calendar-header button {
+  padding: 6px 12px;
+  border: none;
+  background: #00cfff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Grid-ul pentru zilele săptămânii și zilele lunii */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.day-of-week {
+  text-align: center;
+  font-weight: 700;
+  color: #aaa;
+}
+
+.day-cell {
+  background: #2b2b3b;
+  border-radius: 10px;
+  padding: 6px;
+  height: 80px;
+  position: relative;
+}
+
+.date-label {
+  font-size: 12px;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.day-bar {
+  display: flex;
+  height: 24px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #3c3c4d;
+}
+
+.task-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #000;
+  font-weight: 600;
+}
+
+.full-day-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: rgba(255,0,0,0.5);
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 0 10px 0 10px;
+}
